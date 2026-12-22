@@ -113,7 +113,7 @@ def clean_data_autofit(input_file, output_file):
         "Nama Kontak": get_col_data("Negara Pelanggan")
     })
 
-    temp_df["No. Faktur"] = temp_df["No. Faktur"].astype(str).str.replace('INV/', '', regex=False)
+    temp_df["No. Faktur"] = temp_df["No. Faktur"].astype(str).str.replace('INV/FPAS/', '', regex=False)
 
     temp_df["Tgl Faktur"] = temp_df["Tgl Faktur"].apply(parse_tgl_faktur)
     temp_df["Jatuh Tempo"] = temp_df["Jatuh Tempo"].apply(parse_tgl_faktur)
